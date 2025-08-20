@@ -1,24 +1,277 @@
-<!-- 
-HTML Template for Missions, delete and replace with mission HTML
--->
+
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="es">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="stylesheet" href="style.css" />
-  <title>Gnius Club</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Playbook - Preescolar Sesión 4</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
-
 <body>
-  <h1>
-    Playbook HTML Placeholder Template
-  </h1>
-  <p>
-    Replace with actual playbook code.
-  </p>
-  <script src="script.js"></script>
+<header>
+<h1><span class="book-icon">📋</span> <strong>Playbook Sesión 4 Kínder 1</strong></h1>
+<div class="header-widgets">
+<div class="timer-container">
+<span id="timer">⏱️ 00:00</span>
+<button id="startStop">Start</button>
+<button id="reset">Reset</button>
+</div>
+<div class="theme-toggle">
+<i class="fas fa-sun"></i>
+<label class="switch">
+<input type="checkbox" id="theme-toggle-input">
+<span class="slider round"></span>
+</label>
+<i class="fas fa-moon"></i>
+</div>
+</div>
+</header>
+<div class="main-container">
+<aside class="activity-list">
+<h2>Actividades</h2>
+<ul>
+<li><a href="#activity-0">📝</a></li>
+<li><a href="#activity-1">1</a></li>
+<li><a href="#activity-2">2</a></li>
+<li><a href="#activity-3">3</a></li>
+<li><a href="#activity-4">4</a></li>
+</ul>
+<div class="sidebar-info">
+<p>💡 Cada actividad está diseñada para ser lúdica y captar la atención de los más pequeños.</p>
+<p>⏱️ Los tiempos son una guía. Sé flexible y adáptate al ritmo del grupo.</p>
+</div>
+</aside>
+<main class="content">
+<div class="progress-bar">
+<div class="progress"></div>
+</div>
+<button id="toggle-dialogues">Mostrar todos los diálogos</button>
+<div class="activity-card" id="activity-0">
+<h2><span class="book-icon">📝</span> De un Vistazo: Misión ¡Descubriendo Máquinas y la Magia Natural!</h2>
+<p class="overview-subtitle">Resumen rápido de objetivos, materiales y preparación para esta aventura de aprendizaje.</p>
+<div class="overview-table-container">
+<table>
+<thead>
+<tr>
+<th style="width: 50%;">Objetivos, Tácticas y Entregable</th>
+<th style="width: 50%;">Materiales Específicos y Preparación Previa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<strong>Objetivos de Aprendizaje:</strong>
+<ul>
+<li>Consolidar la diferencia entre objetos naturales y artificiales.</li>
+<li>Describir la función de al menos tres máquinas simples.</li>
+<li>Mejorar habilidades motoras finas.</li>
+</ul>
+<strong>Secuencia Didáctica de la Misión:</strong>
+<ul>
+<li>⚡ Actividad 1: Bienvenida y Calentamiento Cerebral</li>
+<li>⚡ Actividad 2: Planteamiento del Reto y Cuento</li>
+<li>⚡ Actividad 3: ¡Manos a la Obra! (Actividad Principal)</li>
+<li>⚡ Actividad 4: Puesta en Común y Cierre de la Misión</li>
+</ul>
+<strong>Entregable Clave:</strong>
+<ul>
+<li>Hoja de trabajo completada con pegatinas clasificadas correctamente (natural vs. máquina).</li>
+<li>Identificación verbal de al menos tres máquinas pegadas en la hoja.</li>
+<li>Construcción de una máquina con LEGO Duplo que demuestre una intención de diseño.</li>
+</ul>
+</td>
+<td>
+<strong>Materiales Específicos:</strong>
+<ul>
+<li>Hojas de papel</li>
+<li>Crayones</li>
+<li>Pegatinas de máquinas y de elementos naturales (árboles, flores)</li>
+<li>LEGO Duplo</li>
+</ul>
+<strong>Preparación Previa para ESTA Sesión:</strong>
+<ol>
+<li><strong>Revisión de Materiales:</strong> Asegurar que todos los materiales estén completos, limpios y listos para ser repartidos.</li>
+<li><strong>Preparación del Espacio:</strong> Organizar el aula para facilitar la actividad (círculo en el suelo, mesas de trabajo, espacio para moverse).</li>
+<li><strong>Familiarización:</strong> Leer el playbook completo para entender el flujo narrativo, los diálogos y las transiciones. Tener clara la historia o el reto que se presentará.</li>
+</ol>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="activity-card" id="activity-1">
+<h2>⚡ Actividad 1: ¡Activando nuestros Súper Sentidos! ⏰ 10 min</h2>
+<p>Comenzamos nuestra aventura despertando nuestros ojos y oídos para encontrar tesoros escondidos.</p>
+<div class="steps">
+<div class="step-card">
+<div class="step-content">
+<h3>Paso 1: Bienvenida a la Misión de Exploradores ⏰ 2 min</h3>
+<p>Recibe a los niños con entusiasmo. Invítalos a sentarse en círculo o en su lugar habitual de reunión. (Proyectar Diapositiva 1)</p>
+</div>
+<div class="collapsible">
+<button type="button" class="collapsible-button">Diálogo Sugerido</button>
+<div class="collapsible-content">
+<p class="dialogue assistant">¡Hola, mis pequeños exploradores y exploradoras de la tecnología y la naturaleza! ¡Qué alegría verlos hoy! ¿Están listos para una misión increíble? ¡Eso es! Hoy vamos a ser detectives muy especiales, ¡vamos a descubrir un mundo lleno de máquinas asombrosas y de cosas maravillosas que nos regala la naturaleza! ¿Quién está listo para activar sus súper sentidos y empezar la aventura?</p>
+</div>
+</div>
+</div>
+<div class="step-card">
+<div class="step-content">
+<h3>Paso 2: Presentación del Juego "Veo Veo" ⏰ 3 min</h3>
+<p>Explica las reglas del juego "Veo Veo", enfatizando que buscarán cosas hechas por el hombre (máquinas) y cosas que vienen de la naturaleza. (Proyectar Diapositiva 2)</p>
+</div>
+<div class="collapsible">
+<button type="button" class="collapsible-button">Diálogo Sugerido</button>
+<div class="collapsible-content">
+<p class="dialogue assistant">Para empezar nuestra misión, vamos a activar nuestros ojos de águila y nuestros oídos de conejo con un juego que me encanta: ¡Veo Veo! Yo les daré una pequeña pista sobre algo que estoy viendo, y ustedes tendrán que adivinar qué es. Pero atención, hoy buscaremos dos tipos de cosas: las que la naturaleza nos regala, como las plantitas o las nubes, y las que las personas construyen para ayudarnos, ¡como un coche o una lámpara! ¿Listos para usar sus ojos de detective?</p>
+</div>
+</div>
+</div>
+<div class="step-card">
+<div class="step-content">
+<h3>Paso 3: ¡A Jugar "Veo Veo" con Máquinas y Naturaleza! ⏰ 5 min</h3>
+<p>Inicia el juego "Veo Veo" con varios ejemplos, alternando entre objetos naturales y máquinas. Asegúrate de que todos participen. (Proyectar Diapositiva 3)</p>
+</div>
+<div class="collapsible">
+<button type="button" class="collapsible-button">Diálogo Sugerido</button>
+<div class="collapsible-content">
+<p class="dialogue assistant">¡Aquí vamos! ¡Veo veo... una máquina que nos da luz cuando el sol se duerme! ¿Qué será? ¡Exacto, la lámpara! ¡Qué observadores! Y ahora, ¡veo veo... algo natural que es verde y nos da aire fresco! ¡Sí, la planta! ¡Son unos genios! ¡Veo veo... una máquina que nos ayuda a escuchar música! (Radio/Bocina). ¡Muy bien! ¡Y veo veo... algo natural que tiene pétalos de colores! (Flor). ¡Excelente! ¡Ahora que nuestros sentidos están súper despiertos, es hora de poner manos a la obra con nuestra misión principal!</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="activity-card" id="activity-2">
+<h2>⚡ Actividad 2: El Gran Mapa del Mundo: ¿Natural o Fabricado? ⏰ 5 min</h2>
+<p>Preparamos nuestro mapa especial para organizar todas las maravillas que descubriremos.</p>
+<div class="steps">
+<div class="step-card">
+<div class="step-content">
+<h3>Paso 1: Presentación del "Mapa Mágico" y su propósito ⏰ 2 min</h3>
+<p>Muestra una hoja dividida por la mitad y explica que es un "mapa mágico" para clasificar descubrimientos. (Proyectar Diapositiva 4)</p>
+</div>
+<div class="collapsible">
+<button type="button" class="collapsible-button">Diálogo Sugerido</button>
+<div class="collapsible-content">
+<p class="dialogue assistant">¡Excelente trabajo, equipo! ¡Han demostrado ser unos detectives geniales! Ahora, para nuestra siguiente parte de la misión, vamos a crear un "Mapa Mágico". Miren, cada uno de ustedes tendrá una hoja como esta, ¡dividida por la mitad! En este mapa vamos a organizar todas las cosas increíbles que vamos a descubrir hoy. ¿Están listos para ser los arquitectos de su propio mapa?</p>
+</div>
+</div>
+</div>
+<div class="step-card">
+<div class="step-content">
+<h3>Paso 2: Creando los Símbolos del Mapa: Sol y Foco ⏰ 3 min</h3>
+<p>Entrega una hoja a cada niño. Guíalos para dibujar un sol en un lado (representando lo natural) y un foco en el otro (representando lo fabricado/máquinas). Refuerza el concepto de cada lado. (Proyectar Diapositiva 5)</p>
+</div>
+<div class="collapsible">
+<button type="button" class="collapsible-button">Diálogo Sugerido</button>
+<div class="collapsible-content">
+<p class="dialogue assistant">¡Muy bien! Ahora, tomen un crayón. De un lado de su hoja, vamos a dibujar un sol brillante y calentito, ¡porque ese lado será para todas las cosas que la naturaleza nos regala! Cosas que crecen solitas, como los árboles o las flores, o que nacen, como los animales. ¡El sol nos da vida! Y del otro lado, ¡vamos a dibujar un foco, como los que nos dan luz en casa! Ese lado será para todas las cosas que las personas construyen, ¡las máquinas y objetos que nos ayudan cada día a hacer muchas cosas! ¿Lo ven? ¡Un sol para la naturaleza y un foco para las máquinas! ¡Excelente!</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="activity-card" id="activity-3">
+<h2>⚡ Actividad 3: ¡A Construir y Clasificar: Mi Mundo de Maravillas! ⏰ 20 min</h2>
+<p>Es momento de usar nuestra creatividad y lógica para organizar los descubrimientos y construir nuestras propias máquinas.</p>
+<div class="steps">
+<div class="step-card">
+<div class="step-content">
+<h3>Paso 1: El Desafío de las Pegatinas: Explicación ⏰ 2 min</h3>
+<p>Explica a los niños que ahora llenarán su "Mapa Mágico" con pegatinas, clasificándolas en el lado natural o el lado de las máquinas. (Proyectar Diapositiva 6)</p>
+</div>
+<div class="collapsible">
+<button type="button" class="collapsible-button">Diálogo Sugerido</button>
+<div class="collapsible-content">
+<p class="dialogue assistant">¡Muy bien, exploradores! Ahora que tenemos nuestro mapa mágico listo, ¡es hora de llenarlo de tesoros! Les voy a dar unas pegatinas misteriosas. ¡Mírenlas bien! Algunas son de cosas que la naturaleza nos regala, ¡como árboles o florecitas! Y otras son de máquinas increíbles que las personas inventaron, ¡como un coche o una licuadora! Su misión es pegarlas en el lado correcto de su hoja. ¿Será natural o fabricado? ¡Ustedes son los detectives! ¡Piensen bien antes de pegar!</p>
+</div>
+</div>
+</div>
+<div class="step-card">
+<div class="step-content">
+<h3>Paso 2: ¡Manos a la Obra con las Pegatinas! ⏰ 8 min</h3>
+<p>Reparte las pegatinas y permite que los niños trabajen individualmente. Circula para ofrecer ayuda y hacer preguntas que refuercen la clasificación. (Usar música tranquila durante la actividad de pegatinas para fomentar la concentración). (Proyectar Diapositiva 7)</p>
+</div>
+<div class="collapsible">
+<button type="button" class="collapsible-button">Diálogo Sugerido</button>
+<div class="collapsible-content">
+<p class="dialogue assistant">¡A trabajar, equipo! Recuerden, el sol para lo natural, el foco para las máquinas. ¡Pueden empezar a pegar! (Mientras los niños trabajan, el maestro puede decir: "¡Oh, veo que pegaste una manzana aquí! ¿La manzana es algo que la naturaleza nos da o que las personas construyen? ¡Excelente! ¿Y este tractor? ¿Es una máquina o algo natural? ¿Para qué sirve el tractor?") ¡Son unos maestros de la clasificación!</p>
+</div>
+</div>
+</div>
+<div class="step-card">
+<div class="step-content">
+<h3>Paso 3: Transición a la Construcción con LEGO Duplo ⏰ 2 min</h3>
+<p>Cuando la mayoría haya terminado con las pegatinas, introduce la siguiente parte de la actividad: construir con LEGO Duplo. (Proyectar Diapositiva 8)</p>
+</div>
+<div class="collapsible">
+<button type="button" class="collapsible-button">Diálogo Sugerido</button>
+<div class="collapsible-content">
+<p class="dialogue assistant">¡Wow, qué bien lo hicieron con las pegatinas! ¡Son unos expertos clasificadores! Y ahora, prepárense porque la creatividad va a volar aún más alto. ¡Vamos a convertirnos en ingenieros y arquitectos de verdad! ¿Qué hacen los ingenieros? ¡Construyen cosas! Pues hoy, ustedes van a construir su propia máquina. ¡Sí, la que ustedes quieran!</p>
+</div>
+</div>
+</div>
+<div class="step-card">
+<div class="step-content">
+<h3>Paso 4: Ingenieros LEGO al Rescate ⏰ 8 min</h3>
+<p>Reparte el LEGO Duplo. Anima a los niños a construir libremente una máquina. Circula por el aula, haciendo preguntas abiertas sobre sus creaciones y su función. (Proyectar Diapositiva 9)</p>
+</div>
+<div class="collapsible">
+<button type="button" class="collapsible-button">Diálogo Sugerido</button>
+<div class="collapsible-content">
+<p class="dialogue assistant">Les daré piezas de LEGO Duplo. Quiero que construyan la máquina que ustedes quieran, ¡la que sea! Puede ser una que ya conozcan, como un coche o un robot, o una que solo exista en su imaginación, ¡una máquina para hacer sonrisas o para viajar a las estrellas! ¿Qué máquina vas a construir? ¿Para qué sirve tu máquina? ¡Qué gran idea! ¿Y qué creen que pasaría si le ponemos esta pieza aquí? ¡Ustedes son unos constructores de primera! ¡Estoy muy impresionado con sus inventos!</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="activity-card" id="activity-4">
+<h2>⚡ Actividad 4: El Gran Círculo de Historias y el Final Feliz ⏰ 5 min</h2>
+<p>Compartimos nuestras creaciones y cerramos la misión con una historia que nos recuerda la magia de nuestro mundo.</p>
+<div class="steps">
+<div class="step-card">
+<div class="step-content">
+<h3>Paso 1: Compartiendo Nuestros Descubrimientos ⏰ 2 min</h3>
+<p>Pide a algunos niños que muestren su hoja de pegatinas y su construcción de LEGO Duplo. Anímalos a nombrar al menos una máquina o un elemento natural que hayan clasificado o construido. (Proyectar Diapositiva 10)</p>
+</div>
+<div class="collapsible">
+<button type="button" class="collapsible-button">Diálogo Sugerido</button>
+<div class="collapsible-content">
+<p class="dialogue assistant">¡Equipo, alto! ¡Misión casi cumplida! ¡Qué maravillas han creado! ¡Estoy muy orgulloso de todos! Ahora es el momento de compartir nuestros descubrimientos. ¿Quién quiere mostrarnos su hoja y contarnos qué máquina o cosa natural pegó? ¡Cuéntanos, María, qué pegaste en el lado del sol? ¡Un árbol! ¡Excelente! ¿Y quién nos enseña su increíble construcción de LEGO? ¡Dinos, Juan, qué hace tu máquina? ¡Es una máquina que hace burbujas! ¡Qué divertido! ¡Felicidades a todos! ¡Han hecho un trabajo espectacular!</p>
+</div>
+</div>
+</div>
+<div class="step-card">
+<div class="step-content">
+<h3>Paso 2: Preparación para el Cuento de la Convivencia ⏰ 1 min</h3>
+<p>Reúne a los niños en un espacio cómodo para el cuento. Baja las luces y crea un ambiente tranquilo y acogedor, preparando el ambiente para la reflexión. (La transición a la hora del cuento se hace bajando las luces). (Proyectar Diapositiva 11)</p>
+</div>
+<div class="collapsible">
+<button type="button" class="collapsible-button">Diálogo Sugerido</button>
+<div class="collapsible-content">
+<p class="dialogue assistant">¡Muy bien, mis pequeños exploradores! Ahora que hemos compartido todas sus ideas maravillosas, es hora de relajarnos y escuchar una historia muy especial. Vamos a bajar un poquito las luces para que sea más acogedor. ¡Busquen un lugar cómodo, cierren un poquito los ojos si quieren, y prepárense para viajar con la imaginación!</p>
+</div>
+</div>
+</div>
+<div class="step-card">
+<div class="step-content">
+<h3>Paso 3: El Cuento del Mundo Armónico y Despedida ⏰ 2 min</h3>
+<p>Narra un cuento corto sobre cómo las máquinas y la naturaleza pueden coexistir en armonía, reforzando el mensaje de la sesión. (Proyectar Diapositiva 12)</p>
+</div>
+<div class="collapsible">
+<button type="button" class="collapsible-button">Diálogo Sugerido</button>
+<div class="collapsible-content">
+<p class="dialogue assistant">Érase una vez, en un lugar lleno de árboles altos y flores de colores (la naturaleza), también había casas con máquinas que hacían la vida más fácil, como licuadoras que hacían jugos deliciosos y coches que nos llevaban a lugares divertidos. Y descubrieron que, ¡podían vivir juntos y ayudarse! Las máquinas podían llevar semillas para plantar más árboles, y los árboles daban madera para construir más cosas útiles. Y así, mis pequeños exploradores, vimos que tanto lo que la Tierra nos regala como lo que nuestras manos construyen, ¡hacen de nuestro mundo un lugar increíble! ¡Misión Cumplida, equipo! ¡Son los mejores! ¡Nos vemos en la próxima aventura!</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+<script src="script.js"></script>
 </body>
-
 </html>
